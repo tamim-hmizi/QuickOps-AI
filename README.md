@@ -13,7 +13,7 @@ QuickOps AI is the recommendation service of QuickOps, a DevOps-as-a-Service pla
 
 ## Tech stack
 
-Python 3.11, FastAPI, Pydantic, Uvicorn, Requests, Ollama with Llama 3.2, Docker.
+Python 3.12, FastAPI, Pydantic, Uvicorn, Requests, Ollama with Llama 3.2, Docker.
 
 ## Architecture
 
